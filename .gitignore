@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.res
+*.pdb
+*.obj
+
+# Claude Code project context - may hold machine details, never publish
+CLAUDE.md
